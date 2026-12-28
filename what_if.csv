@@ -1,0 +1,4 @@
+,median days,90th percentile,over 30 days (share),customer chases a month
+As-is,18.43,37.44,0.18,363.58
+Fix A: automatic hand-off + wallet alert,17.64,35.77,0.17,348.37
+Fix B: A + automatic customer updates,17.64,35.77,0.17,104.51

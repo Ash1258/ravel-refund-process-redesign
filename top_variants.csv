@@ -1,0 +1,10 @@
+activity,cases,share
+Request → Quote → Confirm → Cancel → Supplier OK → Tell accounts → Money in → Match → Pay → Tell customer,189,0.35261194029850745
+Request → Quote → Confirm → Cancel → Supplier OK → Tell accounts → Money in → Match → Approve → Pay → Tell customer,98,0.1828358208955224
+Request → Quote → Confirm → Cancel → Supplier OK → Tell accounts → Money in → Match → Pay,93,0.17350746268656717
+Request → Quote → Confirm → Cancel → Supplier OK → Tell accounts → Money in → Match → Approve → Pay,45,0.08395522388059702
+Request → Quote → Confirm → Cancel → Supplier OK → Credit shell → Tell customer,41,0.07649253731343283
+Request → Quote → Confirm → Cancel → Supplier OK → Money in → Tell accounts → Match → Pay → Tell customer,28,0.05223880597014925
+Request → Quote → Confirm → Cancel → Supplier OK → Money in → Tell accounts → Match → Pay,22,0.041044776119402986
+Request → Quote → Confirm → Cancel → Supplier OK → Money in → Tell accounts → Match → Approve → Pay → Tell customer,13,0.024253731343283583
+Request → Quote → Confirm → Cancel → Supplier OK → Money in → Tell accounts → Match → Approve → Pay,7,0.013059701492537313
